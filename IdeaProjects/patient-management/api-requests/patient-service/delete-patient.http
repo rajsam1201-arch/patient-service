@@ -1,0 +1,2 @@
+### Delete request to Pateint service entity
+DELETE http://localhost:4000/api/patients/d320248f-5c4f-4495-be19-1d693b270573

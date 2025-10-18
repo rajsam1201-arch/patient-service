@@ -1,0 +1,12 @@
+### Update request to patient service entity
+PUT http://localhost:4000/api/patients/6985707e-c548-4aa4-855d-57b1b627380c
+Content-Type: application/json
+
+{
+  "name": "Samrajk100",
+  "email": "samraj99@example.com",
+  "address": "123 Main St, City, Country",
+  "dateOfBirth": "1999-01-12"
+}
+
+###
